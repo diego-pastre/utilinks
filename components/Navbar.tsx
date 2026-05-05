@@ -1,13 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X, Link2 } from "lucide-react";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const pathname = usePathname();
+  
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const links = [
     { href: "/", label: "Início" },
@@ -105,7 +110,7 @@ export function Navbar() {
       </div>
 
       {/* Mobile menu */}
-      {open && (
+      {mounted && open && (
         <div
           style={{
             backgroundColor: "var(--surface)",
