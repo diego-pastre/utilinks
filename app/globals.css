@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #f8f7f4;
+    --surface: #ffffff;
+    --surface-2: #f1efe9;
+    --border: #e4e0d8;
+    --text: #1a1916;
+    --text-muted: #6b6760;
+    --accent: #1a5c38;
+    --accent-light: #e8f4ed;
+    --accent-hover: #154d2f;
+    --municipal: #0d5e2e;
+    --estadual: #1a3a7c;
+    --federal: #7c4a00;
+    --radius: 12px;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Georgia", "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+
+  p, span, button, input, label, a {
+    font-family: "Trebuchet MS", "Lucida Grande", sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.10);
+  }
+
+  .badge-municipal {
+    background-color: #dcfce7;
+    color: #14532d;
+    border: 1px solid #bbf7d0;
+  }
+  .badge-estadual {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    border: 1px solid #bfdbfe;
+  }
+  .badge-federal {
+    background-color: #fef9c3;
+    color: #713f12;
+    border: 1px solid #fde68a;
+  }
+
+  .nav-link {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.15s;
+  }
+  .nav-link:hover {
+    color: var(--text);
+  }
+}
