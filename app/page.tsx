@@ -85,7 +85,8 @@ export default function HomePage() {
                 letterSpacing: "-0.02em",
               }}
             >
-              Serviços do governo,{" "}
+              Serviços do governo{" "}
+              <br/>
               <em style={{ color: "#6ee7b7", fontStyle: "italic" }}>sem complicação</em>
             </h1>
 
